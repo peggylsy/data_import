@@ -12,14 +12,14 @@ os.environ["DJANGO_SETTINGS_MODULE"] = "import_data.settings"
 try:
     import django
     django.setup()
-    print("✅ Django 成功！")
+    print("✅ Django success！")
 except Exception as e:
-    print(f"❌ Django 初始化失败：{str(e)}")
+    print(f"❌ Django fail：{str(e)}")
     sys.exit(1)
 
 try:
     from data_app.models import Customer, Product, Order
-    print("✅ 成功导入data_app模型！")
+    print("✅ import model data_app success！")
 except ImportError as e:
     print(f"❌ 模型导入失败：{str(e)}")
     sys.exit(1)
@@ -27,17 +27,17 @@ except ImportError as e:
 from faker import Faker
 fake = Faker()
 
-def clean_data():
+def clear_data():
     Customer.objects.filter(email__exact="").delete()
     Product.objects.filter(price__lt=0).delete()
-    print("✅ 数据清洗完成！")
+    print("✅ data clear success！")
 
 def format_data():
     for customer in Customer.objects.all():
         if customer.phone and not customer.phone.startswith("+852"):
             customer.phone = f"+852{customer.phone.lstrip('0')}"
             customer.save()
-    print("✅ 数据格式化完成！")
+    print("✅ data format complete！")
 
 def generate_dummy_data():
     for _ in range(25):
@@ -67,7 +67,7 @@ def generate_dummy_data():
             quantity=quantity,
             total_amount=product.price * quantity
         )
-    print("✅ 测试数据生成完成！")
+    print("✅ data test complete！")
 
 
 def export_to_csv(model, filename):
@@ -76,7 +76,7 @@ def export_to_csv(model, filename):
         writer.writerow([field.name for field in model._meta.fields])
         for obj in model.objects.all():
             writer.writerow([getattr(obj, field.name) for field in model._meta.fields])
-    print(f"✅ 数据导出到 {filename} 完成！")
+    print(f"✅ export success {filename} complete！")
 
 
 if __name__ == "__main__":
@@ -88,9 +88,9 @@ if __name__ == "__main__":
     
     
     generate_dummy_data()
-    clean_data()
+    clear_data()
     format_data()
     export_to_csv(Customer, "customers.csv")
     export_to_csv(Product, "products.csv")
     export_to_csv(Order, "orders.csv")
-    print("\n🎉 所有操作完成！")
+    print("\n🎉 all complete！")
