@@ -1,31 +1,31 @@
 id,name,price,category,stock_quantity
-511,Contain,86.00,Sports,409
-512,Term,451.00,Home,147
-513,Child,18.00,Sports,273
-514,Wall,601.00,Clothing,455
-515,Mention,43.00,Home,457
-516,Interview,785.00,Sports,91
-517,Job,303.00,Books,177
-518,Pay,715.00,Electronics,179
-519,Or,552.00,Sports,46
-520,Several,357.00,Sports,126
-521,Environment,282.00,Home,400
-522,End,567.00,Clothing,281
-523,Explain,218.00,Electronics,463
-524,Medical,174.00,Electronics,110
-525,Smile,816.00,Home,196
-526,Follow,124.00,Sports,0
-527,Run,512.00,Home,403
-528,Remember,990.00,Home,4
-529,Human,546.00,Sports,341
-530,Usually,104.00,Electronics,150
-531,Stock,768.00,Sports,485
-532,Entire,496.00,Books,137
-533,View,798.00,Books,434
-534,Letter,887.00,Home,296
-535,Shake,21.00,Electronics,155
-536,Cause,462.00,Sports,379
-537,Project,131.00,Home,149
-538,Manage,668.00,Electronics,465
-539,Worker,119.00,Clothing,321
-540,Republican,793.00,Home,172
+571,Wireless Headphones,199.00,Electronics,45
+572,Office Chair,149.00,Furniture,30
+573,Coffee Maker,88.00,Home Appliances,60
+574,Smart TV 55 inch,89.00,Electronics,60
+575,Gaming Mouse,59.00,Computer Accessories,150
+576,"Mechanical Keyboard,",70.00,Computer Accessories,70
+577,Standing Desk,499.00,Furniture,18
+578,Bluetooth Speaker,80.00,Electronics,80
+579,Smartphone Case,25.00,Mobile Accessories,200
+580,Power Bank,39.00,Mobile Accessories,120
+581,Air Purifier,159.00,Home Appliances,25
+582,LED Desk Lamp,45.00,Home Appliances,55
+583,Robot Vacuum,299.00,Home Appliances,22
+584,DSLR Camera,999.00,Electronics,8
+585,Fitness Tracker,129.00,Wearables,40
+586,Yoga Mat,39.00,Fitness,70
+587,Running Shoes,119.00,Fitness,65
+588,Microwave Oven,189.00,Home Appliances,28
+589,Toaster,49.00,Home Appliances,75
+590,Hair Dryer,69.00,Personal Care,50
+591,Electric Toothbrush,69.00,Personal Care,90
+592,Backpack,79.00,Bags,65
+593,Noise-Cancel Headset,249.00,Electronics,26
+594,Tablet 10 inch,399.00,Electronics,34
+595,External SSD 1TB,149.00,Computer Accessories,48
+596,Office Drawer Unit,179.00,Furniture,17
+597,Monitor 27 inch,299.00,Electronics,29
+598,Wireless Router,129.00,Networking,52
+599,Smartwatch,249.00,Wearables,33
+600,Premium Laptop,1299.00,Electronics,12
